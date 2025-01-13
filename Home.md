@@ -5,13 +5,13 @@ Each style has unique characteristics and use cases, making them suitable for di
 
 | Preview | Description |
 |---------|-------------|
-| ![style 0](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style0.png) | **Style 0 - Mission Passed**<br>Appears for 9 seconds regardless of time setting. Hides textdraws and any other gametext on screen |
-| ![style 1](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style1.png) | **Style 1 - Regular Text**<br>Fades out after 8 seconds, regardless of time set. If you have a time setting longer than that, it will re-appear after fading out and repeat until the time ends |
-| ![style 2](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style2.png) | **Style 2 - Wasted Style**<br>Permanently on screen until the player is respawned |
-| ![style 3](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style3.png) | **Style 3 - Native Variations**<br>N/A |
-| ![style 4](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style4.png) | **Style 4 - Native Variations**<br>N/A |
-| ![style 5](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style5.png) | **Style 5 - Native Variations**<br>Displays for 3 seconds, regardless of what time you set. Will refuse to be shown if it is 'spammed' |
-| ![style 6](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style6.png) | **Style 6 - Native Variations**<br>N/A |
+| ![style 0](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style0.png) | **Style 0 - Mission Passed**<br>Appears for 9 seconds regardless of time setting. Hides textdraws and any other gametext on screen<br><br>To fix use `#define OVERRIDE_NATIVE_GAMETEXT` |
+| ![style 1](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style1.png) | **Style 1 - Mission Name**<br>Fades out after 8 seconds, regardless of time set. If you have a time setting longer than that, it will re-appear after fading out and repeat until the time ends<br><br>To fix use `#define OVERRIDE_NATIVE_GAMETEXT`  |
+| ![style 2](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style2.png) | **Style 2 - Wasted Style**<br>Permanently on screen until the player is respawned<br><br>To fix use `#define OVERRIDE_NATIVE_GAMETEXT`  |
+| ![style 3](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style3.png) | **Style 3 - Native Variations**<br>N/A<br><br>To fix use `#define OVERRIDE_NATIVE_GAMETEXT`  |
+| ![style 4](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style4.png) | **Style 4 - Native Variations**<br>N/A<br><br>To fix use `#define OVERRIDE_NATIVE_GAMETEXT`  |
+| ![style 5](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style5.png) | **Style 5 - Native Variations**<br>Displays for 3 seconds, regardless of what time you set. Will refuse to be shown if it is 'spammed'<br><br>To fix use `#define OVERRIDE_NATIVE_GAMETEXT`  |
+| ![style 6](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style6.png) | **Style 6 - Native Variations**<br>N/A<br><br>To fix use `#define OVERRIDE_NATIVE_GAMETEXT`  |
 
 ## Enhanced Styles (7-16)
 

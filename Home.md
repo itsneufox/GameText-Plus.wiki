@@ -26,4 +26,4 @@ Each style has unique characteristics and use cases, making them suitable for di
 | ![style 13](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style13.png) | **Style 13 - Stunt Bonus**<br>Based on SA stunt bonuses |
 | ![style 14](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style14.png) | **Style 14 - Clock**<br>Based on SA in-game clock. |
 | ![style 15](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style15.png) | **Style 15 - Notification Popup**<br>Based on SA notification popup. |
-| ![style 16](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style16.png) | **Style 16 - Lower Notification**<br>Based on SA notification popup but lowered and cleared from the chat box. |
+| ![style 16](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style16.png) | **Style 16 - Lower Notification**<br>Based on SA notification popup but lowered and cleared from the chat box.<br><br>Credits: imshooter |

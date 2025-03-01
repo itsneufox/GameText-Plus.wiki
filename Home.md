@@ -13,7 +13,7 @@ Each style has unique characteristics and use cases, making them suitable for di
 | ![style 5](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style5.png) | **Style 5 - Native Variations**<br>Displays for 3 seconds, regardless of what time you set. Will refuse to be shown if it is 'spammed'<br><br>To fix use `#define OVERRIDE_NATIVE_GAMETEXT`  |
 | ![style 6](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style6.png) | **Style 6 - Native Variations**<br>N/A<br><br>To fix use `#define OVERRIDE_NATIVE_GAMETEXT`  |
 
-## Enhanced Styles (7-16)
+## Enhanced Styles (7-17)
 
 | Preview | Description |
 |---------|-------------|
@@ -27,3 +27,4 @@ Each style has unique characteristics and use cases, making them suitable for di
 | ![style 14](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style14.png) | **Style 14 - Clock**<br>Based on SA in-game clock. |
 | ![style 15](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style15.png) | **Style 15 - Notification Popup**<br>Based on SA notification popup. |
 | ![style 16](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style16.png) | **Style 16 - Lower Notification**<br>Based on SA notification popup but lowered and cleared from the chat box.<br><br>Credits: imshooter |
+| ![style 17](https://github.com/itsneufox/GameText-Plus/blob/main/wiki/images/style17.png) | **Style 17 - Subtitles**<br>Based on SA subtitles.<br><br>Credits: Vince0789|
